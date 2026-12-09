@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>พรอมต์จากคลิป: สรุป PDF · เทรนด์รูป AI · ใช้ AI ช่วยเรียน · AI 101 ภาษาคน</title>
+<meta name="description" content="พรอมต์ภาษาไทยจากคลิป AI 101 ภาษาคน: สรุป PDF ไม่ให้พลาด, เทรนด์รูป AI ชุดไทย รูปคู่ รูปโปรไฟล์, ใช้ AI ช่วยเรียนและฝึกภาษาอังกฤษ">
+<link rel="stylesheet" href="style.css">
+<style>
+  .lead { font-size: 18px; }
+  .formula { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+  .formula span { background: #fff; border: 2px solid #1d3557; border-radius: 999px; padding: 4px 12px; font-weight: 600; }
+  .card { background: #fff; border: 2px solid #1d3557; border-radius: 14px; box-shadow: 4px 4px 0 #1d3557; padding: 14px 16px; margin: 14px 0; }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .card pre { white-space: pre-wrap; word-break: break-word; font: 16px/1.6 system-ui, -apple-system, sans-serif; background: #fff4e0; border-radius: 8px; padding: 10px 12px; margin: 0; }
+  .card .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 8px; }
+  .card small { opacity: .75; }
+  button.copy { font: 600 14px system-ui, sans-serif; border: 2px solid #1d3557; border-radius: 999px; background: #ff7a59; color: #fff; padding: 6px 14px; cursor: pointer; flex-shrink: 0; }
+  button.copy:focus-visible { outline: 3px solid #1d3557; outline-offset: 2px; }
+  .tip { background: #e3f7ee; border-radius: 12px; padding: 12px 16px; margin: 18px 0; }
+  nav.toc a { margin-right: 12px; white-space: nowrap; }
+  @media print { button.copy, nav.toc { display: none; } .card { box-shadow: none; break-inside: avoid; } body { background: #fff; } }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">← AI 101 ภาษาคน</a> · <a href="prompts.html">🎁 20 พรอมต์พร้อมใช้</a></p>
+  <h1>📋 พรอมต์จากคลิป</h1>
+  <p class="lead">พรอมต์ที่ใช้ในคลิปของเพจ ก๊อปไปวางได้เลย ใช้ได้กับ AI ทุกตัว เปลี่ยนข้อความใน <code>{ปีกกา}</code> เป็นข้อมูลของคุณ</p>
+
+  <nav class="toc"><a href="#pdf">📄 สรุป PDF / เอกสารยาว</a><a href="#photo">👘 เทรนด์รูป AI</a><a href="#study">🎒 ใช้ AI ช่วยเรียน</a></nav>
+
+  <section id="pdf">
+    <h2>📄 สรุป PDF / เอกสารยาว</h2>
+    <p><small>จากคลิป "เอกสารยาวอ่านไม่ไหว? ให้ AI สรุป PDF ยังไงไม่ให้พลาด" · ก่อนอัปโหลด ลบหรือถมดำเลขบัตร เลขบัญชี และข้อมูลลูกค้าออกก่อน</small></p>
+    <div class="card"><h3>1. สรุปตามเป้าหมายของเรา</h3><pre>ฉันเป็น {บทบาท เช่น ผู้เช่า / พนักงานใหม่ / นักศึกษา}
+อ่านเอกสารที่แนบ แล้วสรุปเพื่อให้ฉัน {เป้าหมาย เช่น รู้ว่าต้องจ่ายอะไรบ้าง และข้อไหนที่ฉันเสียเปรียบ}
+ตอบเป็นข้อ ๆ ไม่เกิน 7 ข้อ ใช้ภาษาง่าย ๆ
+ทุกข้อให้ระบุเลขหน้าที่มา เช่น (หน้า 4)</pre></div>
+    <div class="card"><h3>2. ห้ามเดา</h3><pre>ตอบจากเอกสารที่แนบเท่านั้น
+ถ้าเรื่องไหนไม่มีในเอกสาร ให้ตอบว่า "ไม่พบในเอกสาร" ห้ามเดา และห้ามใช้ความรู้ภายนอก
+คำถาม: {คำถาม}</pre></div>
+    <div class="card"><h3>3. ทดสอบว่าอ่านถูกไหม</h3><pre>ในเอกสารนี้ {ถามเรื่องที่คุณรู้คำตอบอยู่แล้ว เช่น ค่าเช่าต่อเดือนเท่าไร}
+ตอบพร้อมเลขหน้า และยกประโยคต้นฉบับมาให้ดูด้วย</pre></div>
+    <div class="card"><h3>4. ไฟล์ยาวมาก สรุปทีละบท</h3><pre>นี่คือบทที่ {เลขบท} จากเอกสาร {ชื่อเอกสาร}
+สรุปเป็น 3–5 ข้อ พร้อมเลขหน้า
+แล้วลิสต์ตัวเลขสำคัญทั้งหมด (เงิน วันที่ จำนวน) แยกไว้ท้ายสุด เพื่อให้ฉันเช็กกับต้นฉบับ</pre></div>
+    <div class="card"><h3>5. หาข้อที่ต้องระวังในสัญญา</h3><pre>ฉันกำลังจะเซ็นสัญญานี้ในฐานะ {บทบาท}
+ลิสต์ข้อที่ฉันควรระวัง เช่น ค่าปรับ เงื่อนไขยกเลิก การต่อสัญญาอัตโนมัติ พร้อมเลขหน้า
+และลิสต์คำถามที่ฉันควรถามอีกฝ่ายหรือผู้เชี่ยวชาญก่อนเซ็น
+(ใช้ช่วยอ่านให้เข้าใจเท่านั้น ไม่ใช่คำปรึกษากฎหมาย)</pre></div>
+  </section>
+
+  <section id="photo">
+    <h2>👘 เทรนด์รูป AI</h2>
+    <p><small>จากคลิป "เทรนด์รูป AI ชุดไทย รูปคู่ ทำยังไง?" · สูตร 5 ส่วน: คนในรูป · ชุด · ฉากหลัง · แสง · สไตล์ · ใช้รูปตัวเอง ถ้ามีคนอื่นหรือเด็กในรูปต้องขออนุญาตก่อน · ใช้กับแอป AI ที่แก้รูปจากรูปที่แนบได้</small></p>
+    <div class="card"><h3>6. ชุดไทย</h3><pre>ใช้หน้าจากรูปที่แนบ
+ใส่ชุดไทย {แบบ เช่น ชุดไทยจักรีสีครีม} ยืนหน้าวัดตอนแสงเย็น
+ภาพเหมือนถ่ายด้วยกล้องฟิล์ม โทนอุ่น ครึ่งตัว
+คงหน้าเดิมไว้ ห้ามเปลี่ยนรูปหน้า</pre></div>
+    <div class="card"><h3>7. รูปคู่ย้อนยุค</h3><pre>ใช้หน้าของทั้งสองคนจากรูปที่แนบ
+แต่งตัวแบบ {ยุค เช่น ยุค 90} นั่งคู่กันใน {ฉาก เช่น ร้านกาแฟเก่า}
+แสงธรรมชาติจากหน้าต่าง ภาพมีเกรนเหมือนรูปฟิล์ม
+คงหน้าเดิมของทั้งสองคนไว้ ห้ามเปลี่ยนรูปหน้า</pre></div>
+    <div class="card"><h3>8. รูปโปรไฟล์ทำงาน</h3><pre>ใช้หน้าจากรูปที่แนบ
+ใส่ {ชุด เช่น เสื้อเชิ้ตสีขาว} พื้นหลังสีเทาอ่อนเรียบ ๆ
+แสงนุ่มด้านหน้า ภาพครึ่งตัว ยิ้มเล็กน้อย สไตล์รูปโปรไฟล์มืออาชีพ
+คงหน้าเดิมไว้ ห้ามเปลี่ยนรูปหน้า</pre></div>
+    <div class="card"><h3>9. แก้ทีละจุด (ส่งต่อในแชตเดิม)</h3><pre>ใช้รูปล่าสุดนี้ แก้แค่ {จุดที่จะแก้ เช่น ขอแสงอุ่นขึ้นอีกนิด / เปลี่ยนสีชุดเป็นสีชมพู}
+ส่วนอื่นเหมือนเดิมทั้งหมด</pre></div>
+    <div class="tip">🪪 รูปติดบัตรจาก AI ใช้เล่นหรือทำโปรไฟล์ได้ แต่ถ้าจะยื่นเอกสารจริง ให้ใช้รูปถ่ายจริงตามที่หน่วยงานกำหนด · โพสต์รูปที่ดูเหมือนจริงมาก ควรบอกคนดูว่าทำด้วย AI</div>
+  </section>
+
+  <section id="study">
+    <h2>🎒 ใช้ AI ช่วยเรียน</h2>
+    <p><small>จากคลิป "ใช้ AI ช่วยเรียน ไม่ใช่ลอกการบ้าน" · บางแอปมีโหมดเรียนในตัว (เช่น ChatGPT Study mode, Gemini Guided Learning) ถ้าไม่มีก็ใช้พรอมต์เหล่านี้แทน</small></p>
+    <div class="card"><h3>10. ติวเตอร์ ถามนำทีละขั้น</h3><pre>เป็นติวเตอร์ของฉันเรื่อง {วิชา/บทเรียน}
+อย่าเฉลยทันที ให้ถามนำทีละขั้น แล้วรอให้ฉันตอบก่อน
+ถ้าฉันตอบผิด ให้บอกใบ้ทีละนิด จนกว่าฉันจะขอเฉลยเอง</pre></div>
+    <div class="card"><h3>11. ให้เราอธิบายกลับ</h3><pre>ฉันจะอธิบายเรื่อง {หัวข้อ} ด้วยภาษาของฉันเอง
+ช่วยชี้ว่าตรงไหนถูก ตรงไหนเข้าใจผิดหรือยังขาด
+แล้วถามคำถาม 1 ข้อเพื่อเช็กว่าฉันเข้าใจจริง
+คำอธิบายของฉัน: """{พิมพ์คำอธิบาย}"""</pre></div>
+    <div class="card"><h3>12. ออกข้อสอบจากชีต</h3><pre>จากชีตนี้ """{วางเนื้อหา หรือแนบไฟล์}"""
+ออกข้อสอบ 10 ข้อ ถามทีละข้อ แล้วรอฉันตอบ
+ข้อไหนที่ฉันตอบผิด ให้อธิบายเฉพาะข้อนั้น สั้น ๆ
+จบแล้วสรุปว่าฉันควรทบทวนเรื่องไหน</pre></div>
+    <div class="card"><h3>13. ฝึกภาษาอังกฤษ เล่นบท</h3><pre>Let's role-play. You are a barista at a coffee shop and I am a customer.
+Talk to me in simple English, one short line at a time.
+At the end of each of your replies, correct my mistakes in this format:
+✏️ You said: ... → Better: ...
+(ถ้าแอปมีโหมดเสียง ใช้โหมดเสียงเพื่อฝึกพูดด้วย)</pre></div>
+    <div class="card"><h3>14. ฝึกศัพท์จากเรื่องที่ชอบ</h3><pre>ฉันชอบเรื่อง {งานอดิเรก เช่น ฟุตบอล / ทำอาหาร}
+สอนศัพท์ภาษาอังกฤษเกี่ยวกับเรื่องนี้ 5 คำ ระดับ {ง่าย/กลาง}
+แต่ละคำมีประโยคตัวอย่างสั้น ๆ แล้วทดสอบฉันทีละคำ</pre></div>
+    <div class="tip">⚠️ AI ตอบผิดได้ ข้อเท็จจริงสำคัญให้เช็กกับหนังสือหรือถามครู · ถ้าโรงเรียนมีกติกาเรื่องการใช้ AI ให้ทำตามนั้น</div>
+  </section>
+
+  <div class="tip">⚠️ อย่าใส่รหัสผ่าน เลขบัตร หรือข้อมูลลูกค้าจริงลงในแอป AI · AI ตอบผิดได้ ตรวจตัวเลข ชื่อ และวันที่ก่อนใช้จริงเสมอ</div>
+
+  <p>ติดตามคลิปอธิบาย AI ภาษาคน ได้ที่เพจ <strong>AI 101 ภาษาคน</strong> บน Facebook, Instagram, TikTok และ YouTube 🎬</p>
+  <p><small>ใช้ฟรี แจกต่อได้ · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></small></p>
+</main>
+<script>
+  // one copy button per card; copies only the prompt text
+  document.querySelectorAll('.card').forEach(function (card) {
+    var pre = card.querySelector('pre');
+    var row = document.createElement('div'); row.className = 'row';
+    var hint = document.createElement('small'); hint.textContent = 'แก้ข้อความใน { } ก่อนส่ง';
+    var btn = document.createElement('button'); btn.className = 'copy'; btn.type = 'button'; btn.textContent = 'คัดลอก';
+    btn.addEventListener('click', function () {
+      var done = function () { btn.textContent = 'คัดลอกแล้ว ✓'; setTimeout(function () { btn.textContent = 'คัดลอก'; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(pre.textContent).then(done, function () {});
+    });
+    row.appendChild(hint); row.appendChild(btn); card.appendChild(row);
+  });
+</script>
+</body>
+</html>
