@@ -18,6 +18,11 @@
   button.copy { font: 600 14px system-ui, sans-serif; border: 2px solid #1d3557; border-radius: 999px; background: #ff7a59; color: #fff; padding: 6px 14px; cursor: pointer; flex-shrink: 0; }
   button.copy:focus-visible { outline: 3px solid #1d3557; outline-offset: 2px; }
   .tip { background: #e3f7ee; border-radius: 12px; padding: 12px 16px; margin: 18px 0; }
+  .shots { display: flex; gap: 10px; margin: 12px 0 6px; align-items: flex-start; }
+  .shots figure { margin: 0; flex: 1; min-width: 0; }
+  .shots img { width: 100%; height: auto; display: block; border-radius: 8px; }
+  .shots img.clear { background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 0 / 20px 20px; }
+  .shots figcaption { text-align: center; font-size: 14px; font-weight: 600; margin-top: 4px; }
   nav.toc a { margin-right: 12px; white-space: nowrap; }
   @media print { button.copy, nav.toc { display: none; } .card { box-shadow: none; break-inside: avoid; } body { background: #fff; } }
 </style>
@@ -28,7 +33,7 @@
   <h1>📋 พรอมต์จากคลิป</h1>
   <p class="lead">พรอมต์ที่ใช้ในคลิปของเพจ ก๊อปไปวางได้เลย ใช้ได้กับ AI ทุกตัว เปลี่ยนข้อความใน <code>{ปีกกา}</code> เป็นข้อมูลของคุณ</p>
 
-  <nav class="toc"><a href="#pdf">📄 สรุป PDF / เอกสารยาว</a><a href="#photo">👘 เทรนด์รูป AI</a><a href="#study">🎒 ใช้ AI ช่วยเรียน</a><a href="#horoscope">🔮 ดูดวงกับ AI</a><a href="#card">🎉 การ์ดปีใหม่ (ส.ค.ส.)</a><a href="#trip">🗺️ วางแผนเที่ยว</a><a href="#budget">💰 ทำงบรายเดือน</a><a href="#resume">💼 เรซูเม่ + สัมภาษณ์งาน</a><a href="#fridge">🍳 คิดเมนูจากตู้เย็น</a><a href="#translate">🌏 แปลให้เป็นธรรมชาติ</a><a href="#projects">📁 คำสั่งประจำแฟ้ม (Projects)</a><a href="#sticker">🐱 ทำตัวละครสติกเกอร์</a><a href="#portfolio">🎓 พอร์ตยื่นมหา'ลัย</a><a href="#yearreview">📊 สรุปงานทั้งปี</a><a href="#exam">📚 วางแผนอ่านสอบ</a><a href="#thaitest">🇹🇭 ข้อสอบภาษาไทย</a></nav>
+  <nav class="toc"><a href="#pdf">📄 สรุป PDF / เอกสารยาว</a><a href="#photo">👘 เทรนด์รูป AI</a><a href="#study">🎒 ใช้ AI ช่วยเรียน</a><a href="#horoscope">🔮 ดูดวงกับ AI</a><a href="#card">🎉 การ์ดปีใหม่ (ส.ค.ส.)</a><a href="#trip">🗺️ วางแผนเที่ยว</a><a href="#budget">💰 ทำงบรายเดือน</a><a href="#resume">💼 เรซูเม่ + สัมภาษณ์งาน</a><a href="#fridge">🍳 คิดเมนูจากตู้เย็น</a><a href="#translate">🌏 แปลให้เป็นธรรมชาติ</a><a href="#projects">📁 คำสั่งประจำแฟ้ม (Projects)</a><a href="#sticker">🐱 ทำตัวละครสติกเกอร์</a><a href="#portfolio">🎓 พอร์ตยื่นมหา'ลัย</a><a href="#yearreview">📊 สรุปงานทั้งปี</a><a href="#exam">📚 วางแผนอ่านสอบ</a><a href="#thaitest">🇹🇭 ข้อสอบภาษาไทย</a><a href="#photo-edit">🍌 แก้รูปสินค้า</a></nav>
 
   <section id="pdf">
     <h2>📄 สรุป PDF / เอกสารยาว</h2>
@@ -317,6 +322,20 @@ At the end of each of your replies, correct my mistakes in this format:
 ภาษาถิ่น: {อีสาน / เหนือ / ใต้}
 ประโยค: {พิมพ์ประโยคที่คนในบ้านพูด}</pre></div>
     <div class="tip">💡 แนวเฉลย: ข้อ 54 ตา-กลม / ตาก-ลม · ข้อ 55 ลงทุนมากแต่ได้ผลน้อย · ข้อ 56 ลูกค้าประชด ไม่พอใจที่ส่งช้า · ข้อ 57 ให้เจ้าของภาษาเป็นคนตรวจ</div>
+  </section>
+
+  <section id="photo-edit">
+    <h2>🍌 แก้รูปสินค้า</h2>
+    <p><small>จากคลิป "Nano Banana 3 มีอะไรใหม่? แก้รูปสินค้าทีละชิ้นได้แล้ว" · แนบรูปสินค้าไปพร้อมพรอมต์ · ตัวอย่างลองจริงด้วย Nano Banana 3 ผ่านโปรแกรม Antigravity ของ Google เมื่อ 16 ธ.ค. 2026 รูปต้นฉบับก็สร้างด้วย AI ผลของคุณอาจต่างไป</small></p>
+    <div class="card"><h3>58. เปลี่ยนสีเฉพาะสินค้า</h3><pre>เปลี่ยนเฉพาะ {กระเป๋า} เป็นสี {เขียวเข้ม หรือรหัสสี}
+ส่วนอื่นของรูปห้ามเปลี่ยน ทั้งคน ฉากหลัง แสง และมุมกล้อง คงสัดส่วนภาพเดิม</pre><div class="shots"><figure><img src="img/photo-edit/before.jpg" alt="รูปต้นฉบับ: กระเป๋าผ้าสีครีมแขวนบนเก้าอี้ไม้" loading="lazy"><figcaption>ก่อน</figcaption></figure><figure><img src="img/photo-edit/p58.jpg" alt="กระเป๋าเป็นสีเขียวเข้ม ส่วนอื่นเหมือนเดิม" loading="lazy"><figcaption>หลัง</figcaption></figure></div><small>ตอนลองใส่: กระเป๋า · เขียวเข้ม</small></div>
+    <div class="card"><h3>59. ตัดพื้นหลังให้โปร่งใส</h3><pre>ตัดเฉพาะ {สินค้า} ออกมาบนพื้นหลังโปร่งใส
+ห้ามเปลี่ยนรูปทรง สี หรือลายของสินค้า</pre><div class="shots"><figure><img src="img/photo-edit/before.jpg" alt="รูปต้นฉบับ: กระเป๋าผ้าสีครีมแขวนบนเก้าอี้ไม้" loading="lazy"><figcaption>ก่อน</figcaption></figure><figure><img class="clear" src="img/photo-edit/p59.png" alt="กระเป๋าบนพื้นหลังโปร่งใส" loading="lazy"><figcaption>หลัง</figcaption></figure></div><small>ตอนลองใส่: กระเป๋า · สายที่เคยถูกเก้าอี้บัง AI วาดเติมให้เอง ต้องเทียบกับของจริง</small></div>
+    <div class="card"><h3>60. เปลี่ยนแค่ฉากหลัง</h3><pre>เก็บ {สินค้า} ไว้เหมือนเดิมทุกอย่าง
+เปลี่ยนแค่ฉากหลังเป็น {โต๊ะไม้ในคาเฟ่} ปรับแสงและเงาให้เข้ากัน คงสัดส่วนภาพเดิม</pre><div class="shots"><figure><img src="img/photo-edit/before.jpg" alt="รูปต้นฉบับ: กระเป๋าผ้าสีครีมแขวนบนเก้าอี้ไม้" loading="lazy"><figcaption>ก่อน</figcaption></figure><figure><img src="img/photo-edit/p60.jpg" alt="กระเป๋าใบเดิมวางบนโต๊ะไม้ในคาเฟ่" loading="lazy"><figcaption>หลัง</figcaption></figure></div><small>ตอนลองใส่: กระเป๋า · โต๊ะไม้ในคาเฟ่</small></div>
+    <div class="card"><h3>61. ใส่ข้อความบนรูป</h3><pre>ใส่ข้อความว่า "{ส่งฟรีทั้งร้าน}" ตรง {มุมขวาบน} สี {แดง หรือรหัสสี}
+สะกดตามนี้ทุกตัวอักษร ห้ามเพิ่มข้อความอื่น คงสัดส่วนภาพเดิม</pre><div class="shots"><figure><img src="img/photo-edit/before.jpg" alt="รูปต้นฉบับ: กระเป๋าผ้าสีครีมแขวนบนเก้าอี้ไม้" loading="lazy"><figcaption>ก่อน</figcaption></figure><figure><img src="img/photo-edit/p61.jpg" alt="รูปเดิมมีข้อความสีแดง ส่งฟรีทั้งร้าน มุมขวาบน" loading="lazy"><figcaption>หลัง</figcaption></figure></div><small>ตอนลองใส่: ส่งฟรีทั้งร้าน · มุมขวาบน · แดง · สะกดถูก แต่ได้ภาพจัตุรัสแม้สั่งให้คงสัดส่วน</small></div>
+    <div class="tip">⚠️ ก่อนโพสต์ขาย เช็กว่าสี ลาย และขนาดตรงกับของจริง และอ่านตัวหนังสือไทยในรูปทุกตัว</div>
   </section>
 
   <div class="tip">⚠️ อย่าใส่รหัสผ่าน เลขบัตร หรือข้อมูลลูกค้าจริงลงในแอป AI · AI ตอบผิดได้ ตรวจตัวเลข ชื่อ และวันที่ก่อนใช้จริงเสมอ</div>
